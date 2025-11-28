@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Hilmi Arif</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="todo-wrapper">
+
+            <!-- Header Section -->
+            <header>
+                <h1 class="title">Todo List</h1>
+            </header>
+
+            <!-- Main Content -->
+            <main>
+
+                <!-- Form Section -->
+                <section class="input-section">
+                    <form>
+                        <input type="text" id="todoInput" class="todo-input" placeholder="Enter a todo...">
+                        <input type="date" id="dateInput" class="date-input" placeholder="Enter Due Date">
+                        <button id="addBtn" class="add-btn">+</button>
+                    </form>
+                </section>
+
+                <!-- Action Section -->
+                <section class="action-section">
+                    <button id="filterBtn" class="filter-btn">Filter</button>
+                    <button id="deleteAllBtn" class="delete-all-btn">Delete All</button>
+                </section>
+
+                <!-- Todo List Section -->
+                <section>
+                    <header class="table-header">
+                        <div class="header-task">Task</div>
+                        <div class="header-date">Due Date</div>
+                        <div class="header-status">Status</div>
+                        <div class="header-actions">Actions</div>
+                    </header>
+
+                    <!-- Todo List Container -->
+                    <div id="todoList" class="todo-list">
+                        <div class="empty-class">No Task Found</div>
+                    </div>
+                    
+                </section>
+            </main>
+
+            <!-- Footer Section -->
+            <footer>
+                <p>&copy; 2025 Hilmi Arif. All rights reserved.</p>
+            </footer>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
